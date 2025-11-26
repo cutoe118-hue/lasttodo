@@ -1,0 +1,75 @@
+
+:root {
+  --bg:#f5f7fb;
+  --card:#ffffff;
+  --text:#1a1a1a;
+  --accent:#3b82f6;
+}
+.dark {
+  --bg:#0e1525;
+  --card:#1a2335;
+  --text:#e5eaf3;
+  --accent:#60a5fa;
+}
+
+*{box-sizing:border-box;}
+body {
+  margin:0; padding:20px;
+  background:var(--bg);
+  color:var(--text);
+  font-family:Inter, Pretendard, sans-serif;
+}
+.wrapper {
+  max-width:700px;
+  margin:0 auto;
+  background:var(--card);
+  padding:25px;
+  border-radius:16px;
+  box-shadow:0 8px 24px rgba(0,0,0,0.1);
+}
+header h1 {
+  margin:0; font-size:1.8rem; font-weight:700;
+}
+header p {
+  margin:6px 0 0; opacity:0.8;
+}
+.progress-box {
+  margin:20px 0;
+}
+.progress-label {
+  display:flex; justify-content:space-between; font-size:1.1rem; font-weight:600;
+}
+.progress-bar {
+  height:14px; background:#d3d9e4; border-radius:10px; overflow:hidden; margin-top:6px;
+}
+.progress-bar #bar {
+  height:100%; background:var(--accent); width:0; transition:0.3s;
+}
+.controls {
+  display:flex; gap:15px; margin-bottom:18px; flex-wrap:wrap;
+}
+.task {
+  padding:14px;
+  background:rgba(255,255,255,0.6);
+  border:1px solid rgba(0,0,0,0.06);
+  border-radius:12px;
+  margin-bottom:10px;
+}
+.task label {
+  display:flex; align-items:flex-start; gap:10px;
+}
+.task input { transform:scale(1.25); margin-top:3px; }
+
+/* confetti */
+.confetti {
+  position:fixed;
+  bottom:0;
+  width:8px; height:12px;
+  border-radius:3px;
+  animation:fly 2.4s linear forwards;
+}
+@keyframes fly {
+  0% { transform:translateY(0) rotate(0deg); opacity:1; }
+  50% { transform:translateY(-50vh) rotate(360deg); }
+  100% { transform:translateY(-100vh) rotate(540deg); opacity:0; }
+}
